@@ -1,0 +1,63 @@
+{
+  "demographics": [
+    {
+      "age_group": "Pediatric",
+      "gender": "F",
+      "count": 2
+    },
+    {
+      "age_group": "Pediatric",
+      "gender": "M",
+      "count": 7
+    },
+    {
+      "age_group": "Pediatric",
+      "gender": "Other",
+      "count": 4
+    },
+    {
+      "age_group": "Adult",
+      "gender": "F",
+      "count": 126
+    },
+    {
+      "age_group": "Adult",
+      "gender": "M",
+      "count": 121
+    },
+    {
+      "age_group": "Adult",
+      "gender": "Other",
+      "count": 121
+    },
+    {
+      "age_group": "Senior",
+      "gender": "F",
+      "count": 34
+    },
+    {
+      "age_group": "Senior",
+      "gender": "M",
+      "count": 40
+    },
+    {
+      "age_group": "Senior",
+      "gender": "Other",
+      "count": 45
+    }
+  ],
+  "top_diagnoses": {
+    "Hypertension": 659,
+    "Asthma": 630,
+    "Diabetes": 610,
+    "Heart Disease": 601
+  },
+  "claims_summary": {
+    "total_claims": 1500,
+    "total_billed": 3774103.54,
+    "total_paid": 2281048.76,
+    "avg_billed": 2516.0690266666666,
+    "paid_claims": "505",
+    "denied_claims": "504"
+  }
+}

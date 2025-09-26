@@ -1,0 +1,46 @@
+# Spark Configuration for Healthcare ETL Pipeline
+app_name: "HealthcareETLPipeline"
+master: "local[*]"
+
+config:
+  # Performance optimizations
+  spark.sql.adaptive.enabled: "true"
+  spark.sql.adaptive.coalescePartitions.enabled: "true"
+  spark.sql.adaptive.skewJoin.enabled: "true"
+  spark.sql.adaptive.localShuffleReader.enabled: "true"
+  spark.sql.adaptive.advisoryPartitionSizeInBytes: "128MB"
+  spark.sql.adaptive.skewJoin.skewedPartitionFactor: "5"
+  spark.sql.adaptive.skewJoin.skewedPartitionThresholdInBytes: "256MB"
+  
+  # Serialization
+  spark.serializer: "org.apache.spark.serializer.KryoSerializer"
+  spark.kryo.unsafe: "true"
+  spark.kryo.registrationRequired: "false"
+  
+  # Arrow optimization
+  spark.sql.execution.arrow.pyspark.enabled: "true"
+  spark.sql.execution.arrow.maxRecordsPerBatch: "10000"
+  
+  # Memory management
+  spark.sql.adaptive.shuffle.targetPostShuffleInputSize: "64MB"
+  spark.sql.adaptive.shuffle.localShuffleReader.enabled: "true"
+  
+  # Caching
+  spark.sql.adaptive.cachedJoin.enabled: "true"
+  
+  # Logging
+  spark.eventLog.enabled: "true"
+  spark.eventLog.dir: "logs/spark-events"
+  
+  # SQL optimizations
+  spark.sql.adaptive.optimizer.excludedRules: ""
+  spark.sql.adaptive.nonEmptyPartitionRatioForBroadcastJoin: "0.2"
+  
+  # Dynamic partition pruning
+  spark.sql.optimizer.dynamicPartitionPruning.enabled: "true"
+  spark.sql.optimizer.dynamicPartitionPruning.useStats: "true"
+  
+  # Cost-based optimizer
+  spark.sql.cbo.enabled: "true"
+  spark.sql.cbo.joinReorder.enabled: "true"
+  spark.sql.statistics.autoUpdate.enabled: "true"

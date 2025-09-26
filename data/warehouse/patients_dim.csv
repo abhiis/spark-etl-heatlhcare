@@ -1,0 +1,501 @@
+patient_id,first_name,last_name,date_of_birth,age,age_group,gender,race,city,state,insurance_provider,has_valid_name
+P000000,Patient0,LastName4,1994-05-21,31,Adult,M,Hispanic,Chicago,CA,Blue Cross,True
+P000001,Patient1,LastName30,1972-11-17,52,Adult,Other,Hispanic,New York,IL,Aetna,True
+P000002,Patient2,LastName14,1984-01-24,41,Adult,F,Black,Los Angeles,IL,UnitedHealth,True
+P000003,Patient3,LastName55,1961-05-25,64,Adult,F,Asian,New York,CA,Blue Cross,True
+P000004,Patient4,LastName22,1954-06-16,71,Senior,M,Black,Los Angeles,NY,Blue Cross,True
+P000005,Patient5,LastName75,1966-01-15,59,Adult,M,Hispanic,Chicago,NY,Cigna,True
+P000006,Patient6,LastName39,1977-03-14,48,Adult,F,Black,New York,IL,Blue Cross,True
+P000007,Patient7,LastName28,1973-10-29,51,Adult,M,Asian,Chicago,IL,Aetna,True
+P000008,Patient8,LastName5,1980-11-02,44,Adult,F,White,Houston,NY,Aetna,True
+P000009,Patient9,LastName69,1979-08-18,46,Adult,M,Asian,Los Angeles,CA,Cigna,True
+P000010,Patient10,LastName61,1979-05-18,46,Adult,F,Asian,New York,TX,Blue Cross,True
+P000011,Patient11,LastName1,1975-04-07,50,Adult,M,Black,New York,TX,Blue Cross,True
+P000012,Patient12,LastName85,1968-01-31,57,Adult,M,Asian,Chicago,TX,Cigna,True
+P000013,Patient13,LastName81,2002-12-21,22,Adult,Other,Other,Houston,NY,Aetna,True
+P000014,Patient14,LastName72,1946-12-12,78,Senior,M,Other,Chicago,NY,UnitedHealth,True
+P000015,Patient15,LastName78,1967-09-28,57,Adult,M,White,Chicago,CA,Cigna,True
+P000016,Patient16,LastName88,1961-10-21,63,Adult,Other,White,Chicago,IL,Cigna,True
+P000017,Patient17,LastName56,1955-03-17,70,Senior,F,Other,New York,TX,Cigna,True
+P000018,Patient18,LastName38,1982-01-31,43,Adult,F,Other,Houston,TX,Cigna,True
+P000019,Patient19,LastName63,2007-06-26,18,Pediatric,Other,Asian,New York,IL,Cigna,True
+P000020,Patient20,LastName73,2006-09-11,19,Adult,Other,White,Chicago,TX,UnitedHealth,True
+P000021,Patient21,LastName7,1945-12-15,79,Senior,Other,White,New York,IL,Aetna,True
+P000022,Patient22,LastName78,1954-04-29,71,Senior,Other,Hispanic,New York,TX,Blue Cross,True
+P000023,Patient23,LastName15,1993-12-02,31,Adult,F,Black,Chicago,TX,Aetna,True
+P000024,Patient24,LastName78,1982-09-24,43,Adult,F,White,New York,IL,Blue Cross,True
+P000025,Patient25,LastName73,1970-01-24,55,Adult,M,Black,New York,CA,UnitedHealth,True
+P000026,Patient26,LastName2,1977-05-27,48,Adult,F,Other,Los Angeles,TX,UnitedHealth,True
+P000027,Patient27,LastName30,2006-10-21,18,Pediatric,Other,Black,New York,TX,UnitedHealth,True
+P000028,Patient28,LastName73,1948-08-04,77,Senior,F,Other,Los Angeles,TX,UnitedHealth,True
+P000029,Patient29,LastName15,1996-05-05,29,Adult,M,White,Houston,TX,Cigna,True
+P000030,Patient30,LastName67,1959-09-10,66,Senior,M,Asian,Chicago,TX,UnitedHealth,True
+P000031,Patient31,LastName39,2005-07-16,20,Adult,F,Hispanic,Los Angeles,TX,Cigna,True
+P000032,Patient32,LastName4,1999-03-13,26,Adult,M,Hispanic,Los Angeles,NY,Aetna,True
+P000033,Patient33,LastName23,2001-05-02,24,Adult,F,Asian,Chicago,IL,UnitedHealth,True
+P000034,Patient34,LastName31,1993-01-05,32,Adult,F,White,Houston,TX,UnitedHealth,True
+P000035,Patient35,LastName85,1956-06-07,69,Senior,Other,White,New York,CA,Aetna,True
+P000036,Patient36,LastName45,1993-04-16,32,Adult,F,White,Chicago,IL,UnitedHealth,True
+P000037,Patient37,LastName51,1995-04-25,30,Adult,M,Black,Chicago,TX,Cigna,True
+P000038,Patient38,LastName77,1983-12-14,41,Adult,M,Black,Chicago,TX,Cigna,True
+P000039,Patient39,LastName6,1958-04-27,67,Senior,Other,Hispanic,Los Angeles,CA,Aetna,True
+P000040,Patient40,LastName97,1997-09-27,27,Adult,M,Asian,Houston,TX,Blue Cross,True
+P000041,Patient41,LastName28,1962-10-22,62,Adult,F,Asian,Los Angeles,TX,Blue Cross,True
+P000042,Patient42,LastName1,1957-05-12,68,Senior,M,Hispanic,Los Angeles,TX,UnitedHealth,True
+P000043,Patient43,LastName27,1961-05-11,64,Adult,F,Other,Chicago,IL,UnitedHealth,True
+P000044,Patient44,LastName27,1950-09-29,74,Senior,F,White,Houston,TX,Blue Cross,True
+P000045,Patient45,LastName91,1976-08-08,49,Adult,M,Hispanic,Houston,TX,Aetna,True
+P000046,Patient46,LastName41,1966-06-14,59,Adult,F,Hispanic,New York,IL,UnitedHealth,True
+P000047,Patient47,LastName16,1962-01-09,63,Adult,Other,Asian,Los Angeles,NY,Aetna,True
+P000048,Patient48,LastName5,1970-08-05,55,Adult,M,Hispanic,Chicago,TX,Cigna,True
+P000049,Patient49,LastName27,2002-12-27,22,Adult,Other,Other,New York,CA,Cigna,True
+P000050,Patient50,LastName49,1997-04-20,28,Adult,F,Asian,New York,IL,UnitedHealth,True
+P000051,Patient51,LastName43,2007-02-06,18,Pediatric,Other,Hispanic,Chicago,IL,Aetna,True
+P000052,Patient52,LastName87,1953-07-24,72,Senior,Other,Other,Los Angeles,TX,UnitedHealth,True
+P000053,Patient53,LastName71,1982-04-17,43,Adult,M,Other,Houston,NY,Cigna,True
+P000054,Patient54,LastName51,1977-02-13,48,Adult,F,White,New York,IL,UnitedHealth,True
+P000055,Patient55,LastName42,2004-04-22,21,Adult,Other,White,Los Angeles,TX,Blue Cross,True
+P000056,Patient56,LastName71,1974-06-22,51,Adult,F,Asian,New York,CA,UnitedHealth,True
+P000057,Patient57,LastName75,2000-09-02,25,Adult,M,White,Los Angeles,TX,Blue Cross,True
+P000058,Patient58,LastName2,1948-04-29,77,Senior,F,Hispanic,New York,CA,Cigna,True
+P000059,Patient59,LastName21,1951-02-12,74,Senior,Other,Asian,New York,CA,UnitedHealth,True
+P000060,Patient60,LastName76,1997-10-06,27,Adult,F,Asian,Houston,NY,Aetna,True
+P000061,Patient61,LastName54,1986-09-03,39,Adult,Other,White,Los Angeles,TX,UnitedHealth,True
+P000062,Patient62,LastName30,1963-12-02,61,Adult,F,Other,Los Angeles,NY,UnitedHealth,True
+P000063,Patient63,LastName52,1996-10-18,28,Adult,Other,Other,Chicago,NY,Cigna,True
+P000064,Patient64,LastName99,1993-02-21,32,Adult,F,White,Chicago,TX,Cigna,True
+P000065,Patient65,LastName94,1984-09-05,41,Adult,F,Black,Chicago,TX,UnitedHealth,True
+P000066,Patient66,LastName58,1999-02-02,26,Adult,M,Other,Chicago,TX,UnitedHealth,True
+P000067,Patient67,LastName8,1955-04-15,70,Senior,Other,Black,New York,TX,Cigna,True
+P000068,Patient68,LastName60,2002-11-20,22,Adult,M,Asian,Chicago,NY,Blue Cross,True
+P000069,Patient69,LastName31,2002-03-16,23,Adult,Other,Asian,Houston,IL,Aetna,True
+P000070,Patient70,LastName51,1984-01-17,41,Adult,F,White,New York,TX,Aetna,True
+P000071,Patient71,LastName51,1974-01-20,51,Adult,M,White,Los Angeles,TX,Blue Cross,True
+P000072,Patient72,LastName80,1961-03-27,64,Adult,F,Hispanic,Chicago,TX,Aetna,True
+P000073,Patient73,LastName55,1995-01-28,30,Adult,F,Hispanic,Houston,TX,Cigna,True
+P000074,Patient74,LastName92,1995-04-10,30,Adult,M,White,New York,IL,Blue Cross,True
+P000075,Patient75,LastName20,2004-01-21,21,Adult,Other,Other,Chicago,CA,Blue Cross,True
+P000076,Patient76,LastName18,1946-04-22,79,Senior,F,Asian,Chicago,NY,UnitedHealth,True
+P000077,Patient77,LastName63,1997-12-02,27,Adult,Other,White,Los Angeles,TX,UnitedHealth,True
+P000078,Patient78,LastName24,2001-06-17,24,Adult,F,Black,Chicago,IL,Blue Cross,True
+P000079,Patient79,LastName66,2001-03-02,24,Adult,Other,Hispanic,Los Angeles,TX,Blue Cross,True
+P000080,Patient80,LastName1,1988-10-12,36,Adult,Other,Black,Houston,NY,UnitedHealth,True
+P000081,Patient81,LastName52,2007-04-27,18,Pediatric,F,Black,Houston,TX,Aetna,True
+P000082,Patient82,LastName76,1949-04-19,76,Senior,F,White,Chicago,NY,UnitedHealth,True
+P000083,Patient83,LastName27,1974-06-24,51,Adult,M,Asian,Chicago,CA,UnitedHealth,True
+P000084,Patient84,LastName73,1976-04-07,49,Adult,F,Other,New York,IL,Blue Cross,True
+P000085,Patient85,LastName64,2005-05-17,20,Adult,M,Other,Los Angeles,NY,Cigna,True
+P000086,Patient86,LastName2,1996-10-20,28,Adult,M,White,New York,IL,UnitedHealth,True
+P000087,Patient87,LastName79,1983-02-20,42,Adult,F,White,New York,NY,Aetna,True
+P000088,Patient88,LastName2,2007-03-25,18,Pediatric,M,Other,Los Angeles,IL,Aetna,True
+P000089,Patient89,LastName10,1981-06-19,44,Adult,F,Asian,Chicago,TX,Blue Cross,True
+P000090,Patient90,LastName46,1950-06-23,75,Senior,F,Hispanic,New York,IL,UnitedHealth,True
+P000091,Patient91,LastName50,1970-11-14,54,Adult,Other,Other,New York,IL,Cigna,True
+P000092,Patient92,LastName62,1997-07-08,28,Adult,Other,Asian,New York,NY,Aetna,True
+P000093,Patient93,LastName6,1991-06-23,34,Adult,F,White,Houston,TX,Cigna,True
+P000094,Patient94,LastName85,2001-10-04,23,Adult,M,White,Houston,CA,Cigna,True
+P000095,Patient95,LastName92,1952-07-09,73,Senior,Other,Hispanic,Chicago,TX,Blue Cross,True
+P000096,Patient96,LastName2,1971-09-21,54,Adult,F,Black,Chicago,TX,Cigna,True
+P000097,Patient97,LastName16,1974-11-05,50,Adult,Other,White,Chicago,NY,Cigna,True
+P000098,Patient98,LastName83,1990-05-21,35,Adult,Other,Black,Houston,NY,Blue Cross,True
+P000099,Patient99,LastName72,1967-11-15,57,Adult,M,Asian,Houston,TX,Aetna,True
+P000100,Patient100,LastName17,1953-11-13,71,Senior,Other,Asian,Chicago,NY,Aetna,True
+P000101,Patient101,LastName10,1954-01-01,71,Senior,M,Black,Chicago,CA,Cigna,True
+P000102,Patient102,LastName41,1991-11-17,33,Adult,M,White,Houston,CA,Aetna,True
+P000103,Patient103,LastName56,1993-09-19,32,Adult,Other,Hispanic,Houston,CA,UnitedHealth,True
+P000104,Patient104,LastName57,1988-11-07,36,Adult,M,Asian,Houston,NY,Blue Cross,True
+P000105,Patient105,LastName7,1949-11-24,75,Senior,Other,Asian,New York,TX,Cigna,True
+P000106,Patient106,LastName96,1988-10-08,36,Adult,Other,White,Houston,IL,Blue Cross,True
+P000107,Patient107,LastName51,1978-05-06,47,Adult,F,Other,New York,IL,Aetna,True
+P000108,Patient108,LastName76,1965-04-12,60,Adult,M,Asian,Chicago,NY,UnitedHealth,True
+P000109,Patient109,LastName100,1961-06-12,64,Adult,F,White,New York,TX,Blue Cross,True
+P000110,Patient110,LastName79,1974-06-07,51,Adult,Other,Black,Chicago,IL,Aetna,True
+P000111,Patient111,LastName36,1984-01-02,41,Adult,F,Asian,Los Angeles,TX,Aetna,True
+P000112,Patient112,LastName48,1947-03-24,78,Senior,F,White,Los Angeles,NY,Aetna,True
+P000113,Patient113,LastName3,1958-09-02,67,Senior,M,Hispanic,Houston,NY,Cigna,True
+P000114,Patient114,LastName44,1961-02-22,64,Adult,F,Other,New York,TX,Cigna,True
+P000115,Patient115,LastName34,1951-07-01,74,Senior,M,Asian,Chicago,IL,Blue Cross,True
+P000116,Patient116,LastName86,1994-02-09,31,Adult,F,Black,Chicago,NY,Aetna,True
+P000117,Patient117,LastName52,1967-06-03,58,Adult,Other,Black,New York,TX,Blue Cross,True
+P000118,Patient118,LastName6,2004-06-17,21,Adult,F,Hispanic,New York,IL,Aetna,True
+P000119,Patient119,LastName27,1952-06-16,73,Senior,F,Black,Los Angeles,TX,Blue Cross,True
+P000120,Patient120,LastName42,1960-04-08,65,Adult,M,White,New York,CA,UnitedHealth,True
+P000121,Patient121,LastName39,1958-03-31,67,Senior,M,Asian,Chicago,IL,Blue Cross,True
+P000122,Patient122,LastName51,1949-04-04,76,Senior,M,Asian,Houston,NY,Aetna,True
+P000123,Patient123,LastName58,1979-02-17,46,Adult,F,White,Chicago,IL,Blue Cross,True
+P000124,Patient124,LastName28,2003-01-13,22,Adult,Other,Black,Chicago,NY,Cigna,True
+P000125,Patient125,LastName30,1947-08-14,78,Senior,F,Asian,Los Angeles,CA,UnitedHealth,True
+P000126,Patient126,LastName28,1971-07-28,54,Adult,M,Asian,New York,TX,Aetna,True
+P000127,Patient127,LastName43,1949-02-01,76,Senior,M,Black,New York,CA,UnitedHealth,True
+P000128,Patient128,LastName30,1987-06-24,38,Adult,Other,Hispanic,New York,CA,Aetna,True
+P000129,Patient129,LastName45,1948-12-30,76,Senior,F,Asian,Los Angeles,NY,Blue Cross,True
+P000130,Patient130,LastName3,1963-10-21,61,Adult,Other,Asian,New York,IL,Blue Cross,True
+P000131,Patient131,LastName50,1992-08-31,33,Adult,Other,Black,Los Angeles,TX,Cigna,True
+P000132,Patient132,LastName87,1986-11-18,38,Adult,Other,Hispanic,New York,TX,Cigna,True
+P000133,Patient133,LastName55,1947-02-07,78,Senior,Other,Black,Houston,TX,Aetna,True
+P000134,Patient134,LastName7,2000-10-23,24,Adult,Other,White,New York,IL,Blue Cross,True
+P000135,Patient135,LastName16,1967-03-22,58,Adult,M,Black,New York,NY,UnitedHealth,True
+P000136,Patient136,LastName23,1971-05-16,54,Adult,Other,White,New York,NY,UnitedHealth,True
+P000137,Patient137,LastName51,1986-07-30,39,Adult,F,White,Los Angeles,TX,UnitedHealth,True
+P000138,Patient138,LastName35,2005-05-06,20,Adult,Other,Hispanic,New York,IL,Blue Cross,True
+P000139,Patient139,LastName34,1977-11-09,47,Adult,M,White,Chicago,TX,Blue Cross,True
+P000140,Patient140,LastName68,2001-06-19,24,Adult,Other,Black,Los Angeles,TX,Cigna,True
+P000141,Patient141,LastName65,1989-12-20,35,Adult,Other,Hispanic,Houston,IL,Aetna,True
+P000142,Patient142,LastName52,1976-03-19,49,Adult,M,White,Los Angeles,TX,Blue Cross,True
+P000143,Patient143,LastName2,1950-04-08,75,Senior,M,Hispanic,Los Angeles,IL,Aetna,True
+P000144,Patient144,LastName82,2001-03-03,24,Adult,F,Hispanic,New York,TX,Blue Cross,True
+P000145,Patient145,LastName98,1967-02-19,58,Adult,M,Asian,Chicago,CA,Blue Cross,True
+P000146,Patient146,LastName55,1999-05-17,26,Adult,F,Other,Los Angeles,NY,Blue Cross,True
+P000147,Patient147,LastName88,1956-03-19,69,Senior,Other,Hispanic,Los Angeles,TX,Blue Cross,True
+P000148,Patient148,LastName46,1991-03-24,34,Adult,F,Hispanic,Chicago,TX,UnitedHealth,True
+P000149,Patient149,LastName20,1988-03-27,37,Adult,F,Other,Chicago,NY,Cigna,True
+P000150,Patient150,LastName15,1971-04-19,54,Adult,M,Black,New York,NY,Blue Cross,True
+P000151,Patient151,LastName93,1967-08-10,58,Adult,F,Black,Chicago,NY,Cigna,True
+P000152,Patient152,LastName94,1972-01-31,53,Adult,F,White,Los Angeles,TX,Cigna,True
+P000153,Patient153,LastName63,1990-02-16,35,Adult,Other,Asian,Los Angeles,CA,UnitedHealth,True
+P000154,Patient154,LastName25,2002-04-26,23,Adult,M,Hispanic,Los Angeles,TX,Aetna,True
+P000155,Patient155,LastName51,1992-06-04,33,Adult,Other,Asian,Los Angeles,NY,Cigna,True
+P000156,Patient156,LastName81,1948-04-05,77,Senior,Other,White,New York,IL,Cigna,True
+P000157,Patient157,LastName2,1959-01-06,66,Senior,M,Hispanic,Los Angeles,TX,Cigna,True
+P000158,Patient158,LastName15,2000-10-31,24,Adult,M,Black,New York,NY,UnitedHealth,True
+P000159,Patient159,LastName76,2003-11-20,21,Adult,Other,Black,Houston,TX,Blue Cross,True
+P000160,Patient160,LastName9,1966-09-11,59,Adult,F,Hispanic,Chicago,IL,Blue Cross,True
+P000161,Patient161,LastName61,1995-04-14,30,Adult,F,White,Chicago,NY,Aetna,True
+P000162,Patient162,LastName68,1966-08-21,59,Adult,Other,Asian,Houston,IL,UnitedHealth,True
+P000163,Patient163,LastName48,1990-05-07,35,Adult,Other,White,Los Angeles,TX,Aetna,True
+P000164,Patient164,LastName75,1960-01-03,65,Adult,M,Other,Houston,CA,Blue Cross,True
+P000165,Patient165,LastName6,1990-10-25,34,Adult,Other,Black,New York,TX,Blue Cross,True
+P000166,Patient166,LastName16,1977-03-20,48,Adult,M,Asian,New York,CA,Blue Cross,True
+P000167,Patient167,LastName70,2006-06-18,19,Adult,F,Asian,New York,TX,Aetna,True
+P000168,Patient168,LastName42,1971-05-24,54,Adult,Other,Asian,Los Angeles,TX,Cigna,True
+P000169,Patient169,LastName17,2007-09-21,18,Pediatric,M,Hispanic,New York,TX,Blue Cross,True
+P000170,Patient170,LastName3,1992-07-04,33,Adult,Other,Black,New York,NY,Aetna,True
+P000171,Patient171,LastName33,1987-08-30,38,Adult,F,Black,Chicago,NY,Blue Cross,True
+P000172,Patient172,LastName41,1977-09-15,48,Adult,Other,White,Los Angeles,NY,Aetna,True
+P000173,Patient173,LastName5,1949-01-04,76,Senior,Other,Hispanic,Houston,NY,Aetna,True
+P000174,Patient174,LastName29,1990-09-01,35,Adult,M,Asian,New York,IL,Aetna,True
+P000175,Patient175,LastName2,1971-04-04,54,Adult,M,Asian,New York,CA,Blue Cross,True
+P000176,Patient176,LastName21,1970-01-22,55,Adult,Other,Black,Los Angeles,TX,Aetna,True
+P000177,Patient177,LastName65,1955-07-06,70,Senior,M,Asian,Los Angeles,NY,Aetna,True
+P000178,Patient178,LastName28,1969-04-14,56,Adult,M,Other,Los Angeles,CA,Aetna,True
+P000179,Patient179,LastName6,1958-07-18,67,Senior,F,Asian,Houston,IL,Blue Cross,True
+P000180,Patient180,LastName23,1963-06-22,62,Adult,F,Other,Los Angeles,NY,Blue Cross,True
+P000181,Patient181,LastName93,1953-09-16,72,Senior,F,Hispanic,Chicago,NY,Cigna,True
+P000182,Patient182,LastName34,1964-06-28,61,Adult,Other,Hispanic,Houston,IL,Cigna,True
+P000183,Patient183,LastName54,1945-11-11,79,Senior,Other,Other,Los Angeles,CA,UnitedHealth,True
+P000184,Patient184,LastName82,2000-05-10,25,Adult,F,Black,New York,CA,Cigna,True
+P000185,Patient185,LastName30,1956-06-06,69,Senior,F,White,Chicago,IL,Blue Cross,True
+P000186,Patient186,LastName65,1968-11-18,56,Adult,M,Other,Houston,NY,Aetna,True
+P000187,Patient187,LastName20,1945-12-02,79,Senior,Other,Hispanic,New York,IL,Blue Cross,True
+P000188,Patient188,LastName47,1999-10-26,25,Adult,Other,Other,Los Angeles,NY,Blue Cross,True
+P000189,Patient189,LastName65,1956-02-12,69,Senior,Other,Other,Los Angeles,TX,Cigna,True
+P000190,Patient190,LastName46,1978-05-12,47,Adult,M,Asian,Los Angeles,CA,Blue Cross,True
+P000191,Patient191,LastName44,1975-07-06,50,Adult,M,Other,Los Angeles,IL,Blue Cross,True
+P000192,Patient192,LastName21,1957-04-01,68,Senior,M,Asian,Chicago,IL,Cigna,True
+P000193,Patient193,LastName25,1985-05-15,40,Adult,M,Hispanic,Chicago,TX,Aetna,True
+P000194,Patient194,LastName82,1946-01-21,79,Senior,M,Hispanic,New York,TX,Aetna,True
+P000195,Patient195,LastName81,1968-12-30,56,Adult,F,Asian,New York,NY,Blue Cross,True
+P000196,Patient196,LastName61,1990-09-01,35,Adult,Other,Other,Los Angeles,TX,Cigna,True
+P000197,Patient197,LastName92,1989-05-14,36,Adult,Other,Asian,Houston,IL,UnitedHealth,True
+P000198,Patient198,LastName1,1984-08-29,41,Adult,Other,Other,Houston,IL,Cigna,True
+P000199,Patient199,LastName38,1968-08-01,57,Adult,M,White,Chicago,CA,Aetna,True
+P000200,Patient200,LastName65,1996-11-22,28,Adult,M,Other,Los Angeles,IL,Cigna,True
+P000201,Patient201,LastName37,1966-05-07,59,Adult,Other,White,Houston,CA,Aetna,True
+P000202,Patient202,LastName25,1987-02-02,38,Adult,Other,Hispanic,Houston,NY,Cigna,True
+P000203,Patient203,LastName56,1952-08-04,73,Senior,F,Other,New York,TX,Blue Cross,True
+P000204,Patient204,LastName49,1998-04-14,27,Adult,Other,Asian,Chicago,TX,UnitedHealth,True
+P000205,Patient205,LastName60,1956-08-14,69,Senior,M,White,Chicago,NY,UnitedHealth,True
+P000206,Patient206,LastName93,1995-12-29,29,Adult,F,Asian,Chicago,NY,Cigna,True
+P000207,Patient207,LastName83,1998-10-05,26,Adult,F,Black,Chicago,NY,Blue Cross,True
+P000208,Patient208,LastName18,1979-09-13,46,Adult,Other,Asian,Houston,NY,Blue Cross,True
+P000209,Patient209,LastName99,1985-06-09,40,Adult,Other,Hispanic,Chicago,IL,Cigna,True
+P000210,Patient210,LastName2,1997-10-04,27,Adult,M,Black,Chicago,CA,Cigna,True
+P000211,Patient211,LastName97,1956-01-14,69,Senior,Other,White,Los Angeles,IL,Cigna,True
+P000212,Patient212,LastName30,1972-12-16,52,Adult,F,Hispanic,New York,CA,UnitedHealth,True
+P000213,Patient213,LastName76,1962-01-22,63,Adult,M,Hispanic,Houston,NY,Aetna,True
+P000214,Patient214,LastName53,1984-08-23,41,Adult,Other,Hispanic,Los Angeles,CA,Cigna,True
+P000215,Patient215,LastName48,1947-01-22,78,Senior,Other,Asian,New York,CA,Aetna,True
+P000216,Patient216,LastName24,1947-06-15,78,Senior,Other,Black,Chicago,TX,UnitedHealth,True
+P000217,Patient217,LastName53,1949-03-13,76,Senior,Other,Other,Houston,IL,UnitedHealth,True
+P000218,Patient218,LastName69,1962-07-20,63,Adult,M,Other,New York,NY,UnitedHealth,True
+P000219,Patient219,LastName71,1955-05-07,70,Senior,Other,Black,Chicago,IL,UnitedHealth,True
+P000220,Patient220,LastName48,1973-01-03,52,Adult,M,Hispanic,Chicago,TX,UnitedHealth,True
+P000221,Patient221,LastName69,2005-09-27,19,Adult,Other,Black,Houston,CA,Blue Cross,True
+P000222,Patient222,LastName86,2001-11-10,23,Adult,F,Other,Los Angeles,CA,Blue Cross,True
+P000223,Patient223,LastName60,2004-10-07,20,Adult,M,Hispanic,Los Angeles,NY,Aetna,True
+P000224,Patient224,LastName62,1978-09-08,47,Adult,M,Other,Los Angeles,CA,UnitedHealth,True
+P000225,Patient225,LastName81,1977-09-29,47,Adult,Other,Other,New York,IL,UnitedHealth,True
+P000226,Patient226,LastName14,1975-10-05,49,Adult,M,Asian,Chicago,NY,Cigna,True
+P000227,Patient227,LastName7,1993-12-25,31,Adult,Other,Asian,Chicago,CA,Cigna,True
+P000228,Patient228,LastName19,2004-06-24,21,Adult,Other,Asian,Los Angeles,IL,Blue Cross,True
+P000229,Patient229,LastName20,1967-01-05,58,Adult,F,Hispanic,Chicago,NY,Cigna,True
+P000230,Patient230,LastName5,1946-07-18,79,Senior,F,Hispanic,Houston,CA,Cigna,True
+P000231,Patient231,LastName59,1957-02-19,68,Senior,F,White,Los Angeles,NY,UnitedHealth,True
+P000232,Patient232,LastName75,1985-02-16,40,Adult,Other,Other,New York,NY,Blue Cross,True
+P000233,Patient233,LastName16,1997-08-05,28,Adult,Other,Hispanic,Chicago,NY,Aetna,True
+P000234,Patient234,LastName40,1974-04-07,51,Adult,F,White,Los Angeles,NY,Cigna,True
+P000235,Patient235,LastName2,1963-09-13,62,Adult,Other,Hispanic,Houston,IL,Cigna,True
+P000236,Patient236,LastName48,1981-07-06,44,Adult,F,White,Chicago,IL,Aetna,True
+P000237,Patient237,LastName6,1957-04-26,68,Senior,F,Hispanic,Chicago,IL,Aetna,True
+P000238,Patient238,LastName47,2006-01-30,19,Adult,F,White,Houston,IL,Aetna,True
+P000239,Patient239,LastName75,1976-08-07,49,Adult,F,White,Houston,CA,Blue Cross,True
+P000240,Patient240,LastName18,2001-03-24,24,Adult,Other,Hispanic,New York,CA,Blue Cross,True
+P000241,Patient241,LastName5,1995-04-28,30,Adult,F,Black,Houston,CA,UnitedHealth,True
+P000242,Patient242,LastName46,1959-08-05,66,Senior,M,White,New York,TX,Cigna,True
+P000243,Patient243,LastName99,1990-12-15,34,Adult,Other,Black,Chicago,IL,Blue Cross,True
+P000244,Patient244,LastName37,1989-05-01,36,Adult,F,Asian,Houston,TX,Cigna,True
+P000245,Patient245,LastName74,1989-03-18,36,Adult,M,Black,Los Angeles,CA,Cigna,True
+P000246,Patient246,LastName28,1956-08-13,69,Senior,M,Other,Chicago,TX,UnitedHealth,True
+P000247,Patient247,LastName3,1956-10-02,68,Senior,M,Asian,Los Angeles,TX,Aetna,True
+P000248,Patient248,LastName13,1983-05-30,42,Adult,M,Hispanic,Houston,NY,Blue Cross,True
+P000249,Patient249,LastName62,1978-04-10,47,Adult,Other,Black,Chicago,TX,Blue Cross,True
+P000250,Patient250,LastName69,1968-04-23,57,Adult,F,Other,New York,IL,Aetna,True
+P000251,Patient251,LastName58,1946-10-12,78,Senior,F,Hispanic,Los Angeles,CA,Blue Cross,True
+P000252,Patient252,LastName99,1974-04-29,51,Adult,M,Other,Houston,TX,Blue Cross,True
+P000253,Patient253,LastName34,1991-07-19,34,Adult,M,Other,Chicago,NY,Blue Cross,True
+P000254,Patient254,LastName46,1995-07-20,30,Adult,F,Black,Chicago,NY,Aetna,True
+P000255,Patient255,LastName97,1969-03-06,56,Adult,Other,Asian,Los Angeles,NY,UnitedHealth,True
+P000256,Patient256,LastName39,2006-10-10,18,Pediatric,F,White,New York,IL,Aetna,True
+P000257,Patient257,LastName50,1986-03-06,39,Adult,M,Black,Los Angeles,NY,Cigna,True
+P000258,Patient258,LastName42,1946-03-08,79,Senior,F,Hispanic,Houston,CA,UnitedHealth,True
+P000259,Patient259,LastName3,1997-06-24,28,Adult,F,Other,Los Angeles,TX,UnitedHealth,True
+P000260,Patient260,LastName84,1950-04-23,75,Senior,M,Other,Los Angeles,NY,Cigna,True
+P000261,Patient261,LastName93,2007-03-16,18,Pediatric,M,Black,Houston,NY,Blue Cross,True
+P000262,Patient262,LastName30,1996-07-31,29,Adult,M,Other,New York,TX,Aetna,True
+P000263,Patient263,LastName63,1981-12-26,43,Adult,M,White,Chicago,CA,Aetna,True
+P000264,Patient264,LastName9,1969-07-10,56,Adult,M,Other,Los Angeles,IL,UnitedHealth,True
+P000265,Patient265,LastName70,2006-01-27,19,Adult,M,Other,Houston,IL,Aetna,True
+P000266,Patient266,LastName6,1975-02-09,50,Adult,M,Asian,Houston,NY,Aetna,True
+P000267,Patient267,LastName7,1979-10-15,45,Adult,Other,Hispanic,New York,TX,Blue Cross,True
+P000268,Patient268,LastName53,1980-06-07,45,Adult,Other,Asian,Los Angeles,CA,Blue Cross,True
+P000269,Patient269,LastName16,1953-03-20,72,Senior,Other,Black,Chicago,CA,Blue Cross,True
+P000270,Patient270,LastName58,1975-02-15,50,Adult,M,Other,Los Angeles,TX,Cigna,True
+P000271,Patient271,LastName57,1947-05-04,78,Senior,M,Asian,Houston,TX,Aetna,True
+P000272,Patient272,LastName82,1995-06-02,30,Adult,M,Black,Chicago,NY,Blue Cross,True
+P000273,Patient273,LastName84,1957-06-24,68,Senior,M,Other,Los Angeles,NY,UnitedHealth,True
+P000274,Patient274,LastName37,1998-06-14,27,Adult,Other,Hispanic,Los Angeles,NY,Blue Cross,True
+P000275,Patient275,LastName7,2003-09-09,22,Adult,Other,Asian,Los Angeles,TX,Cigna,True
+P000276,Patient276,LastName93,1964-07-23,61,Adult,Other,White,Houston,IL,Blue Cross,True
+P000277,Patient277,LastName35,1948-10-05,76,Senior,F,White,New York,TX,Blue Cross,True
+P000278,Patient278,LastName100,1984-06-21,41,Adult,Other,Other,Los Angeles,CA,UnitedHealth,True
+P000279,Patient279,LastName82,1965-07-02,60,Adult,Other,Other,Houston,IL,Aetna,True
+P000280,Patient280,LastName63,2000-09-13,25,Adult,Other,Hispanic,New York,TX,Cigna,True
+P000281,Patient281,LastName30,1962-02-03,63,Adult,M,Hispanic,Los Angeles,IL,UnitedHealth,True
+P000282,Patient282,LastName67,1974-09-09,51,Adult,Other,Other,Chicago,CA,Cigna,True
+P000283,Patient283,LastName38,1971-04-11,54,Adult,Other,Black,Houston,IL,Cigna,True
+P000284,Patient284,LastName30,1950-07-14,75,Senior,F,White,Houston,NY,Aetna,True
+P000285,Patient285,LastName60,2006-01-18,19,Adult,M,Other,New York,TX,Blue Cross,True
+P000286,Patient286,LastName99,1961-06-01,64,Adult,Other,Asian,New York,CA,Aetna,True
+P000287,Patient287,LastName39,1947-05-28,78,Senior,Other,Hispanic,Houston,CA,UnitedHealth,True
+P000288,Patient288,LastName79,1983-04-16,42,Adult,M,Asian,Houston,TX,Aetna,True
+P000289,Patient289,LastName66,1973-07-18,52,Adult,F,Asian,Houston,NY,Aetna,True
+P000290,Patient290,LastName5,1949-07-10,76,Senior,M,Hispanic,Houston,TX,Cigna,True
+P000291,Patient291,LastName6,1959-01-22,66,Senior,F,Black,Chicago,NY,Cigna,True
+P000292,Patient292,LastName88,2007-01-09,18,Pediatric,M,Black,Los Angeles,IL,Aetna,True
+P000293,Patient293,LastName72,1961-05-31,64,Adult,M,Black,Los Angeles,IL,Aetna,True
+P000294,Patient294,LastName12,1997-03-14,28,Adult,F,Hispanic,New York,TX,Blue Cross,True
+P000295,Patient295,LastName99,2006-04-15,19,Adult,Other,Hispanic,Houston,CA,Aetna,True
+P000296,Patient296,LastName38,1980-05-21,45,Adult,M,Hispanic,Chicago,TX,Blue Cross,True
+P000297,Patient297,LastName76,1971-04-06,54,Adult,M,Other,New York,NY,Aetna,True
+P000298,Patient298,LastName11,1981-03-15,44,Adult,Other,Hispanic,Houston,NY,UnitedHealth,True
+P000299,Patient299,LastName72,1989-03-26,36,Adult,Other,Other,New York,IL,UnitedHealth,True
+P000300,Patient300,LastName84,1965-08-27,60,Adult,M,Black,New York,IL,Blue Cross,True
+P000301,Patient301,LastName34,1952-03-13,73,Senior,Other,Black,Chicago,TX,UnitedHealth,True
+P000302,Patient302,LastName32,2000-08-27,25,Adult,F,Hispanic,Los Angeles,TX,Cigna,True
+P000303,Patient303,LastName55,1999-08-14,26,Adult,M,Asian,New York,CA,Blue Cross,True
+P000304,Patient304,LastName85,1973-11-13,51,Adult,F,Hispanic,Houston,CA,Cigna,True
+P000305,Patient305,LastName88,1973-08-09,52,Adult,F,Hispanic,Chicago,NY,Aetna,True
+P000306,Patient306,LastName58,1962-01-10,63,Adult,Other,Black,New York,TX,Aetna,True
+P000307,Patient307,LastName33,1959-11-09,65,Adult,F,Other,New York,CA,Aetna,True
+P000308,Patient308,LastName42,1960-02-06,65,Adult,Other,White,New York,NY,Aetna,True
+P000309,Patient309,LastName91,2003-12-16,21,Adult,M,Hispanic,New York,TX,UnitedHealth,True
+P000310,Patient310,LastName73,1985-10-24,39,Adult,F,Other,New York,IL,Cigna,True
+P000311,Patient311,LastName85,1949-11-17,75,Senior,Other,Asian,Los Angeles,NY,Cigna,True
+P000312,Patient312,LastName97,1957-09-17,68,Senior,M,Black,Chicago,CA,Blue Cross,True
+P000313,Patient313,LastName6,1953-05-04,72,Senior,M,Asian,Chicago,TX,UnitedHealth,True
+P000314,Patient314,LastName26,1966-02-07,59,Adult,F,White,Houston,CA,Aetna,True
+P000315,Patient315,LastName72,1991-01-11,34,Adult,F,Black,Los Angeles,CA,Cigna,True
+P000316,Patient316,LastName19,1968-06-25,57,Adult,F,Hispanic,Houston,TX,Cigna,True
+P000317,Patient317,LastName55,1971-09-29,53,Adult,F,Other,Chicago,TX,Blue Cross,True
+P000318,Patient318,LastName50,1991-11-21,33,Adult,F,Black,Los Angeles,IL,UnitedHealth,True
+P000319,Patient319,LastName87,1966-02-27,59,Adult,M,Asian,Chicago,TX,Cigna,True
+P000320,Patient320,LastName99,2003-08-17,22,Adult,M,Other,Chicago,NY,UnitedHealth,True
+P000321,Patient321,LastName91,1978-07-24,47,Adult,F,Other,Houston,NY,Cigna,True
+P000322,Patient322,LastName25,1950-11-20,74,Senior,Other,White,Houston,CA,Blue Cross,True
+P000323,Patient323,LastName85,2002-10-03,22,Adult,F,Asian,Los Angeles,CA,Cigna,True
+P000324,Patient324,LastName20,1973-07-16,52,Adult,M,Hispanic,Los Angeles,CA,Aetna,True
+P000325,Patient325,LastName41,1965-09-30,59,Adult,Other,Other,Houston,IL,Aetna,True
+P000326,Patient326,LastName73,1953-02-08,72,Senior,F,Asian,Houston,CA,Cigna,True
+P000327,Patient327,LastName3,1985-10-31,39,Adult,M,White,New York,CA,Cigna,True
+P000328,Patient328,LastName63,1957-07-12,68,Senior,F,Other,Los Angeles,NY,Aetna,True
+P000329,Patient329,LastName66,1954-10-11,70,Senior,Other,Asian,Los Angeles,IL,Blue Cross,True
+P000330,Patient330,LastName91,1952-10-03,72,Senior,M,Black,Chicago,CA,Aetna,True
+P000331,Patient331,LastName61,1999-01-22,26,Adult,Other,Black,Chicago,NY,Aetna,True
+P000332,Patient332,LastName43,2000-07-09,25,Adult,Other,Other,New York,TX,Blue Cross,True
+P000333,Patient333,LastName36,1976-03-11,49,Adult,M,Asian,Chicago,TX,UnitedHealth,True
+P000334,Patient334,LastName4,1952-08-31,73,Senior,F,Hispanic,Los Angeles,TX,UnitedHealth,True
+P000335,Patient335,LastName11,1984-04-30,41,Adult,M,Black,New York,NY,Blue Cross,True
+P000336,Patient336,LastName93,1991-02-24,34,Adult,F,Asian,Houston,IL,Aetna,True
+P000337,Patient337,LastName3,1949-10-22,75,Senior,M,Asian,Chicago,CA,UnitedHealth,True
+P000338,Patient338,LastName10,1996-09-02,29,Adult,M,Other,Chicago,CA,UnitedHealth,True
+P000339,Patient339,LastName83,1998-06-24,27,Adult,Other,Hispanic,New York,TX,Aetna,True
+P000340,Patient340,LastName27,1953-11-08,71,Senior,F,Black,New York,NY,UnitedHealth,True
+P000341,Patient341,LastName11,1959-07-27,66,Senior,F,Hispanic,Chicago,NY,UnitedHealth,True
+P000342,Patient342,LastName63,1963-03-17,62,Adult,Other,Black,New York,CA,Blue Cross,True
+P000343,Patient343,LastName92,1974-03-31,51,Adult,F,Other,New York,NY,Blue Cross,True
+P000344,Patient344,LastName60,1954-12-30,70,Senior,Other,Asian,Chicago,CA,Cigna,True
+P000345,Patient345,LastName81,2007-03-23,18,Pediatric,Other,Other,Los Angeles,CA,Cigna,True
+P000346,Patient346,LastName85,1980-11-06,44,Adult,Other,Hispanic,New York,CA,Cigna,True
+P000347,Patient347,LastName7,1951-01-18,74,Senior,Other,Other,Los Angeles,CA,Blue Cross,True
+P000348,Patient348,LastName59,1952-10-19,72,Senior,M,Hispanic,Chicago,NY,Aetna,True
+P000349,Patient349,LastName48,1981-01-24,44,Adult,F,White,Houston,IL,Aetna,True
+P000350,Patient350,LastName70,2001-05-24,24,Adult,Other,Hispanic,New York,CA,Cigna,True
+P000351,Patient351,LastName81,1951-11-11,73,Senior,M,Other,Houston,TX,UnitedHealth,True
+P000352,Patient352,LastName17,2003-12-02,21,Adult,Other,White,Chicago,TX,Cigna,True
+P000353,Patient353,LastName17,1973-12-30,51,Adult,M,White,New York,TX,Cigna,True
+P000354,Patient354,LastName63,1990-09-17,35,Adult,F,White,Chicago,NY,Cigna,True
+P000355,Patient355,LastName77,1962-05-07,63,Adult,M,White,New York,NY,Cigna,True
+P000356,Patient356,LastName62,1986-01-18,39,Adult,F,Hispanic,Houston,TX,UnitedHealth,True
+P000357,Patient357,LastName50,1993-09-19,32,Adult,Other,Other,Los Angeles,IL,Cigna,True
+P000358,Patient358,LastName80,1946-07-29,79,Senior,M,White,Los Angeles,CA,Aetna,True
+P000359,Patient359,LastName19,1999-10-01,25,Adult,M,White,Los Angeles,CA,UnitedHealth,True
+P000360,Patient360,LastName76,1963-09-18,62,Adult,F,Other,New York,TX,Aetna,True
+P000361,Patient361,LastName14,1967-10-14,57,Adult,F,Hispanic,Chicago,IL,Aetna,True
+P000362,Patient362,LastName62,1979-04-26,46,Adult,F,White,Chicago,TX,Blue Cross,True
+P000363,Patient363,LastName20,1948-02-27,77,Senior,Other,Other,Houston,CA,UnitedHealth,True
+P000364,Patient364,LastName69,2000-02-07,25,Adult,Other,Other,Houston,IL,Cigna,True
+P000365,Patient365,LastName8,1978-11-11,46,Adult,F,Black,New York,CA,Aetna,True
+P000366,Patient366,LastName16,1988-08-28,37,Adult,M,Asian,Los Angeles,IL,Blue Cross,True
+P000367,Patient367,LastName87,1964-11-27,60,Adult,M,Hispanic,Los Angeles,IL,Aetna,True
+P000368,Patient368,LastName76,2006-08-06,19,Adult,F,Black,Los Angeles,IL,Cigna,True
+P000369,Patient369,LastName89,1975-07-11,50,Adult,F,Black,Los Angeles,IL,UnitedHealth,True
+P000370,Patient370,LastName33,1955-07-22,70,Senior,Other,Hispanic,Houston,CA,Cigna,True
+P000371,Patient371,LastName16,1968-08-10,57,Adult,M,Hispanic,Chicago,NY,Cigna,True
+P000372,Patient372,LastName59,1995-07-17,30,Adult,M,Black,Chicago,NY,Blue Cross,True
+P000373,Patient373,LastName71,1965-07-06,60,Adult,F,White,Houston,TX,UnitedHealth,True
+P000374,Patient374,LastName54,1997-10-02,27,Adult,Other,Hispanic,Chicago,NY,Blue Cross,True
+P000375,Patient375,LastName51,1997-09-06,28,Adult,F,Black,Chicago,NY,Blue Cross,True
+P000376,Patient376,LastName44,1963-07-12,62,Adult,Other,White,Los Angeles,NY,Blue Cross,True
+P000377,Patient377,LastName17,1986-07-01,39,Adult,M,Asian,Los Angeles,CA,Cigna,True
+P000378,Patient378,LastName2,1956-06-25,69,Senior,Other,Other,Chicago,IL,UnitedHealth,True
+P000379,Patient379,LastName65,1949-08-13,76,Senior,Other,Black,Houston,CA,Cigna,True
+P000380,Patient380,LastName52,1982-01-30,43,Adult,M,Asian,New York,CA,Aetna,True
+P000381,Patient381,LastName35,2004-10-06,20,Adult,Other,Other,Los Angeles,CA,Cigna,True
+P000382,Patient382,LastName17,1981-01-27,44,Adult,M,Asian,Los Angeles,NY,Aetna,True
+P000383,Patient383,LastName50,1969-05-07,56,Adult,M,Asian,Houston,IL,UnitedHealth,True
+P000384,Patient384,LastName59,1946-08-06,79,Senior,Other,White,Los Angeles,NY,Blue Cross,True
+P000385,Patient385,LastName77,1990-09-09,35,Adult,F,Black,New York,TX,Blue Cross,True
+P000386,Patient386,LastName12,1976-07-20,49,Adult,M,Black,Houston,IL,Aetna,True
+P000387,Patient387,LastName13,1984-04-26,41,Adult,F,Asian,New York,CA,Aetna,True
+P000388,Patient388,LastName62,1991-09-24,34,Adult,M,Other,Los Angeles,TX,UnitedHealth,True
+P000389,Patient389,LastName9,1965-08-26,60,Adult,F,Black,Chicago,TX,Blue Cross,True
+P000390,Patient390,LastName38,1967-06-01,58,Adult,Other,White,Houston,IL,UnitedHealth,True
+P000391,Patient391,LastName47,1998-11-18,26,Adult,F,Other,Houston,IL,Cigna,True
+P000392,Patient392,LastName47,1977-01-15,48,Adult,M,Black,Houston,IL,Cigna,True
+P000393,Patient393,LastName84,1984-07-18,41,Adult,Other,White,Los Angeles,CA,Blue Cross,True
+P000394,Patient394,LastName21,1959-11-16,65,Adult,Other,Black,Houston,IL,UnitedHealth,True
+P000395,Patient395,LastName39,1974-09-29,50,Adult,M,Hispanic,Houston,TX,Cigna,True
+P000396,Patient396,LastName62,1993-09-04,32,Adult,F,Hispanic,Los Angeles,NY,Cigna,True
+P000397,Patient397,LastName35,1953-11-05,71,Senior,Other,Black,Houston,NY,Aetna,True
+P000398,Patient398,LastName11,1980-06-10,45,Adult,F,Hispanic,Los Angeles,TX,UnitedHealth,True
+P000399,Patient399,LastName67,2006-10-06,18,Pediatric,M,Black,New York,NY,Aetna,True
+P000400,Patient400,LastName7,1970-11-10,54,Adult,Other,Black,Los Angeles,TX,UnitedHealth,True
+P000401,Patient401,LastName46,1992-10-22,32,Adult,F,White,Los Angeles,TX,Aetna,True
+P000402,Patient402,LastName15,1965-07-26,60,Adult,Other,White,New York,NY,Cigna,True
+P000403,Patient403,LastName98,1970-04-22,55,Adult,Other,White,Chicago,CA,Aetna,True
+P000404,Patient404,LastName66,1959-12-14,65,Adult,F,Other,Chicago,NY,Cigna,True
+P000405,Patient405,LastName38,1994-03-23,31,Adult,Other,White,Chicago,CA,Cigna,True
+P000406,Patient406,LastName39,1947-08-01,78,Senior,Other,Other,Houston,IL,Aetna,True
+P000407,Patient407,LastName59,2005-09-23,20,Adult,M,Asian,Chicago,CA,UnitedHealth,True
+P000408,Patient408,LastName45,1964-11-28,60,Adult,Other,Asian,Chicago,IL,Aetna,True
+P000409,Patient409,LastName18,1981-06-15,44,Adult,M,Other,Los Angeles,IL,Cigna,True
+P000410,Patient410,LastName33,1967-01-27,58,Adult,F,Black,New York,IL,Cigna,True
+P000411,Patient411,LastName31,1993-03-31,32,Adult,M,Black,Chicago,NY,Aetna,True
+P000412,Patient412,LastName21,1959-06-10,66,Senior,M,Hispanic,Chicago,CA,UnitedHealth,True
+P000413,Patient413,LastName15,1964-05-20,61,Adult,Other,Other,Los Angeles,NY,Aetna,True
+P000414,Patient414,LastName66,1954-02-12,71,Senior,M,White,New York,CA,Blue Cross,True
+P000415,Patient415,LastName81,1990-03-27,35,Adult,M,Hispanic,New York,TX,Cigna,True
+P000416,Patient416,LastName25,1945-11-26,79,Senior,Other,Black,Chicago,CA,UnitedHealth,True
+P000417,Patient417,LastName87,1992-01-24,33,Adult,F,Other,Chicago,TX,UnitedHealth,True
+P000418,Patient418,LastName67,1957-08-15,68,Senior,Other,Hispanic,Houston,IL,Cigna,True
+P000419,Patient419,LastName7,1958-01-15,67,Senior,F,White,Houston,NY,Aetna,True
+P000420,Patient420,LastName69,1958-02-28,67,Senior,M,Black,Los Angeles,NY,UnitedHealth,True
+P000421,Patient421,LastName68,1982-08-28,43,Adult,F,Black,New York,IL,Cigna,True
+P000422,Patient422,LastName24,1986-01-08,39,Adult,Other,Black,New York,CA,Cigna,True
+P000423,Patient423,LastName47,1982-06-30,43,Adult,M,Hispanic,Houston,CA,Cigna,True
+P000424,Patient424,LastName52,2002-02-01,23,Adult,F,Other,Houston,TX,Blue Cross,True
+P000425,Patient425,LastName75,1998-09-02,27,Adult,Other,Hispanic,New York,IL,Aetna,True
+P000426,Patient426,LastName9,1954-09-27,70,Senior,Other,Hispanic,Los Angeles,IL,Cigna,True
+P000427,Patient427,LastName61,1981-02-11,44,Adult,M,White,Los Angeles,IL,Aetna,True
+P000428,Patient428,LastName43,1968-08-17,57,Adult,F,Hispanic,Los Angeles,IL,UnitedHealth,True
+P000429,Patient429,LastName9,1961-09-27,63,Adult,F,White,Chicago,CA,Aetna,True
+P000430,Patient430,LastName18,1999-09-07,26,Adult,Other,Other,New York,CA,Cigna,True
+P000431,Patient431,LastName18,1963-03-22,62,Adult,Other,White,New York,IL,Blue Cross,True
+P000432,Patient432,LastName57,1980-02-18,45,Adult,F,Hispanic,Houston,CA,Blue Cross,True
+P000433,Patient433,LastName33,1990-02-28,35,Adult,M,Other,Chicago,CA,Blue Cross,True
+P000434,Patient434,LastName34,1949-11-25,75,Senior,M,Black,Houston,TX,Aetna,True
+P000435,Patient435,LastName79,1991-09-05,34,Adult,Other,Other,Chicago,CA,Cigna,True
+P000436,Patient436,LastName48,1991-10-17,33,Adult,F,Asian,Los Angeles,CA,Aetna,True
+P000437,Patient437,LastName54,1982-12-27,42,Adult,F,Hispanic,Houston,TX,Cigna,True
+P000438,Patient438,LastName64,1980-03-09,45,Adult,Other,Hispanic,New York,TX,UnitedHealth,True
+P000439,Patient439,LastName2,1973-04-04,52,Adult,M,White,Houston,CA,Blue Cross,True
+P000440,Patient440,LastName46,1970-05-02,55,Adult,Other,Other,Chicago,CA,Aetna,True
+P000441,Patient441,LastName93,1957-04-29,68,Senior,M,Black,New York,NY,Aetna,True
+P000442,Patient442,LastName25,1956-03-17,69,Senior,M,Other,Los Angeles,CA,Cigna,True
+P000443,Patient443,LastName10,1995-07-24,30,Adult,Other,Other,Houston,NY,UnitedHealth,True
+P000444,Patient444,LastName33,2006-10-24,18,Pediatric,M,Black,Los Angeles,NY,Aetna,True
+P000445,Patient445,LastName28,2007-01-14,18,Pediatric,M,Black,Los Angeles,CA,Aetna,True
+P000446,Patient446,LastName51,1983-07-01,42,Adult,F,White,New York,IL,Blue Cross,True
+P000447,Patient447,LastName13,1966-02-22,59,Adult,F,White,Houston,TX,UnitedHealth,True
+P000448,Patient448,LastName85,1964-04-13,61,Adult,F,Asian,Los Angeles,IL,Cigna,True
+P000449,Patient449,LastName25,1946-02-18,79,Senior,M,Other,Houston,NY,UnitedHealth,True
+P000450,Patient450,LastName51,1977-06-26,48,Adult,F,Asian,Los Angeles,CA,Aetna,True
+P000451,Patient451,LastName4,1949-06-28,76,Senior,Other,White,Los Angeles,TX,UnitedHealth,True
+P000452,Patient452,LastName33,1968-01-18,57,Adult,M,Asian,Los Angeles,NY,Aetna,True
+P000453,Patient453,LastName95,1987-04-06,38,Adult,M,Asian,Houston,TX,Blue Cross,True
+P000454,Patient454,LastName97,1949-08-29,76,Senior,M,Other,New York,IL,Aetna,True
+P000455,Patient455,LastName1,1991-07-15,34,Adult,Other,White,Los Angeles,IL,Cigna,True
+P000456,Patient456,LastName30,1994-09-04,31,Adult,M,Black,New York,IL,Blue Cross,True
+P000457,Patient457,LastName27,1998-04-11,27,Adult,Other,Asian,Houston,IL,UnitedHealth,True
+P000458,Patient458,LastName78,1987-05-21,38,Adult,Other,Other,Chicago,IL,UnitedHealth,True
+P000459,Patient459,LastName45,1974-03-17,51,Adult,Other,Other,Los Angeles,NY,UnitedHealth,True
+P000460,Patient460,LastName67,1960-01-07,65,Adult,F,White,New York,CA,Aetna,True
+P000461,Patient461,LastName21,1962-10-04,62,Adult,M,Hispanic,Houston,NY,UnitedHealth,True
+P000462,Patient462,LastName58,1953-01-24,72,Senior,M,Other,New York,IL,UnitedHealth,True
+P000463,Patient463,LastName47,1997-09-24,28,Adult,F,Hispanic,New York,IL,UnitedHealth,True
+P000464,Patient464,LastName47,1987-10-11,37,Adult,M,Other,New York,TX,Blue Cross,True
+P000465,Patient465,LastName81,1984-01-20,41,Adult,Other,Other,Chicago,CA,Aetna,True
+P000466,Patient466,LastName83,1956-01-03,69,Senior,Other,Black,New York,IL,Blue Cross,True
+P000467,Patient467,LastName21,1966-08-31,59,Adult,M,White,Los Angeles,IL,UnitedHealth,True
+P000468,Patient468,LastName4,1974-06-24,51,Adult,M,Other,Chicago,TX,Cigna,True
+P000469,Patient469,LastName50,2005-12-17,19,Adult,F,White,Chicago,NY,Blue Cross,True
+P000470,Patient470,LastName46,1984-01-19,41,Adult,Other,Black,Los Angeles,TX,Cigna,True
+P000471,Patient471,LastName13,1968-09-27,56,Adult,F,Other,New York,TX,Cigna,True
+P000472,Patient472,LastName55,1956-08-03,69,Senior,F,Hispanic,Houston,NY,UnitedHealth,True
+P000473,Patient473,LastName86,2005-04-11,20,Adult,M,Other,Houston,NY,Blue Cross,True
+P000474,Patient474,LastName51,1990-04-10,35,Adult,M,Asian,New York,IL,UnitedHealth,True
+P000475,Patient475,LastName32,1951-04-04,74,Senior,F,Asian,Los Angeles,TX,Blue Cross,True
+P000476,Patient476,LastName86,1984-05-04,41,Adult,Other,Black,Chicago,IL,Aetna,True
+P000477,Patient477,LastName30,1967-11-27,57,Adult,F,Black,New York,CA,Blue Cross,True
+P000478,Patient478,LastName55,1951-02-04,74,Senior,Other,Hispanic,Los Angeles,CA,Cigna,True
+P000479,Patient479,LastName29,1970-04-07,55,Adult,M,Asian,Chicago,TX,Cigna,True
+P000480,Patient480,LastName40,1995-09-30,29,Adult,M,Asian,Los Angeles,CA,Blue Cross,True
+P000481,Patient481,LastName18,1949-04-24,76,Senior,Other,Asian,Chicago,IL,Aetna,True
+P000482,Patient482,LastName28,1963-02-05,62,Adult,M,Hispanic,Los Angeles,IL,Aetna,True
+P000483,Patient483,LastName70,1995-12-22,29,Adult,F,Other,New York,NY,UnitedHealth,True
+P000484,Patient484,LastName17,1967-05-31,58,Adult,Other,Other,Chicago,TX,Cigna,True
+P000485,Patient485,LastName12,1998-08-28,27,Adult,F,Asian,Los Angeles,NY,Blue Cross,True
+P000486,Patient486,LastName94,2002-12-10,22,Adult,F,Hispanic,New York,NY,Aetna,True
+P000487,Patient487,LastName54,1990-09-01,35,Adult,F,White,New York,NY,Cigna,True
+P000488,Patient488,LastName55,2003-10-17,21,Adult,M,Black,Chicago,TX,Aetna,True
+P000489,Patient489,LastName47,1949-10-06,75,Senior,M,Asian,Houston,CA,UnitedHealth,True
+P000490,Patient490,LastName51,1974-02-06,51,Adult,Other,Asian,Houston,TX,UnitedHealth,True
+P000491,Patient491,LastName96,2004-06-03,21,Adult,F,Asian,New York,NY,UnitedHealth,True
+P000492,Patient492,LastName5,2001-03-20,24,Adult,Other,White,Los Angeles,NY,Cigna,True
+P000493,Patient493,LastName30,1995-07-14,30,Adult,M,Hispanic,Houston,TX,Blue Cross,True
+P000494,Patient494,LastName99,1966-06-15,59,Adult,F,White,Houston,IL,UnitedHealth,True
+P000495,Patient495,LastName42,1947-06-07,78,Senior,F,White,New York,IL,Blue Cross,True
+P000496,Patient496,LastName80,1957-10-17,67,Senior,F,Asian,Houston,NY,Aetna,True
+P000497,Patient497,LastName5,1947-02-27,78,Senior,F,Black,Chicago,NY,Aetna,True
+P000498,Patient498,LastName70,1952-07-26,73,Senior,Other,Other,New York,TX,UnitedHealth,True
+P000499,Patient499,LastName27,1999-08-18,26,Adult,Other,Hispanic,New York,TX,UnitedHealth,True
